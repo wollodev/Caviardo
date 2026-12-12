@@ -55,7 +55,7 @@ Detection is automatic and will miss things or redact too much now and then. **A
 
 Get the latest macOS version from the [releases page](https://github.com/wollodev/Caviardo/releases/latest): download the `.dmg`, open it and drag Caviardo to Applications. It needs macOS 26 or later, is signed and notarized by Apple, and keeps itself up to date.
 
-The iOS app is not distributed yet. Build it from source, for iOS or iPadOS 26 or later.
+The app for iPhone and iPad is on the [App Store](https://apps.apple.com/app/caviardo/id6846071075). It needs iOS or iPadOS 26 or later.
 
 ## Build from source
 

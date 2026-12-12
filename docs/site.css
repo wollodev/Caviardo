@@ -183,7 +183,7 @@ h1 {
     flex: none;
 }
 
-/* The note at the right end: the number of the latest version, filled in by site.js, or "coming soon". */
+/* The note at the right end: the number of the latest version, filled in by site.js, or the devices the app is for. */
 .meta {
     margin-left: auto;
     padding-left: 0.5rem;
@@ -213,13 +213,20 @@ h1 {
     transform: none;
 }
 
-/* The iOS app is not out yet: a greyed-out place for its badge. */
-.soon {
+/* The second button, for the App Store: outlined, so the Mac download stays the first thing seen. */
+.store {
     border-color: var(--line);
-    color: var(--muted);
-    font-weight: 500;
-    cursor: default;
-    user-select: none;
+    color: var(--ink);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.store:hover {
+    border-color: var(--muted);
+    transform: translateY(-1px);
+}
+
+.store:active {
+    transform: none;
 }
 
 /* Screenshots: the Mac window, with the iPhone standing over its lower right corner */
@@ -335,7 +342,8 @@ footer a:hover {
 
 @media (prefers-reduced-motion: reduce) {
     .lede mark,
-    .primary {
+    .primary,
+    .store {
         transition: none;
     }
 }
